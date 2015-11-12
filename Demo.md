@@ -1,1 +1,2 @@
 # Demo
+[[images/demo.png]]
